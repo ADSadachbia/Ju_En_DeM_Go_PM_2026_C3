@@ -1,0 +1,9 @@
+schema: spec-driven
+
+context: |
+  Proyecto académico "Tarea 9" con dos programas en C para Linux.
+  Usar ncurses para la interfaz TUI.
+  Compilar con gcc y Makefile.
+  Los headers de ncurses se incluyen en vendor/ncurses por si no están instalados en el sistema.
+  Mantener documentación OpenSpec en openspec/.
+  Todo el contenido debe quedar listo para subir a git.
